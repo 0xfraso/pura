@@ -1,0 +1,40 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+ruff_cache/
+
+# Local files
+*.log
+*.bak
+*.tmp
+tmp/
+.DS_Store
+
+# Model cache (downloaded from Hugging Face)
+.cache/
